@@ -3,9 +3,6 @@ Welcome to the lukas-learn wiki!
 
 ustawienia ~/.gitconfig:
 
-[user]
-      name = Jacek Kiljański
-      email = jkiljanski@gmail.com
     [core]
       editor = vim
     	autocrlf = true
